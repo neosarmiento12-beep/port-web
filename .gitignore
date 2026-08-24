@@ -1,0 +1,9 @@
+# tooling / local state
+_index/
+.vercel/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# stray empty file
+hmtl

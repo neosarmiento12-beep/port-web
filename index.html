@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neo S. Chavez — Software Developer</title>
+<meta name="description" content="Neo S. Chavez — Software Developer. Web development, AI automation, and network-certified fundamentals. BSIT, Pateros Technological College.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#080b14" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f5f7fc" media="(prefers-color-scheme: light)">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Neo S. Chavez — Software Developer">
+<meta property="og:description" content="Web development, AI automation, and Cisco-certified networking fundamentals. BSIT, Pateros Technological College.">
+<!-- After deploying, change og:image to the FULL url, e.g.
+     https://your-site.vercel.app/assets/img/og-card.jpg
+     Link previews on Messenger/Facebook/Twitter need an absolute URL. -->
+<meta property="og:image" content="assets/img/og-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<script>
+/* Apply the saved theme before first paint so the page never flashes the wrong one. */
+(function(){
+  try{
+    var t = localStorage.getItem('nc-theme');
+    if(t !== 'light' && t !== 'dark'){
+      t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    }
+    document.documentElement.setAttribute('data-theme', t);
+  }catch(e){}
+})();
+</script>
+</head>
+<body>
+
+<div class="bg-layer">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+  <div class="grid-lines"></div>
+</div>
+
+<div class="scroll-progress"><span id="progressBar"></span></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="brand">
+      <span class="brand-mark">NC</span>
+      <span class="brand-text">Neo&nbsp;S.&nbsp;Chavez</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#experience">Experience</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact" class="nav-cta">Hire Me</a>
+    </nav>
+    <div class="nav-tools">
+      <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle theme">
+        <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button type="button" class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="status-pill reveal">
+        <span class="dot"></span> Open to software development roles
+      </div>
+      <h1 class="reveal" style="--d:.05s">
+        Hi, I&rsquo;m <span class="grad">Neo Chavez</span>.<br>
+        I build for the web.
+      </h1>
+      <p class="lead reveal" style="--d:.12s">
+        A software developer aspirant seeking an opportunity to apply his technical skills and
+        knowledge in a professional work environment while continuing to develop expertise and
+        contribute to the success of the organization.
+      </p>
+      <div class="hero-actions reveal" style="--d:.19s">
+        <a href="#contact" class="btn btn-primary">
+          Get in touch
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="https://github.com/neosarmiento12-beep" target="_blank" rel="noopener" class="btn btn-ghost">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.8 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.4 4.7 18.4 5 18.4 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.8-5.8 7.8-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+          GitHub
+        </a>
+      </div>
+      <div class="hero-stats reveal" style="--d:.26s">
+        <div class="stat"><b>13+</b><span>Certifications</span></div>
+        <div class="stat"><b>BSIT</b><span>2022 - 2026</span></div>
+        <div class="stat"><b>AI</b><span>Automation Intern</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal" style="--d:.1s">
+      <div class="photo-frame">
+        <div class="photo-glow"></div>
+        <div class="photo-stack">
+          <img class="ph ph-dark" src="assets/img/portrait-dark.jpg" alt="Portrait of Neo S. Chavez">
+          <img class="ph ph-light" src="assets/img/portrait-light.jpg" alt="Neo S. Chavez in a barong">
+        </div>
+        <span class="px-corner tl"></span><span class="px-corner tr"></span>
+        <span class="px-corner bl"></span><span class="px-corner br"></span>
+        <div class="photo-ring"></div>
+      </div>
+      <div class="float-chip chip-1"><code>&lt;/&gt;</code> Full-stack</div>
+      <div class="float-chip chip-2">Cisco Certified Path</div>
+      <div class="float-chip chip-3">Python / JS / React</div>
+      <div class="px-field" aria-hidden="true">
+        <i style="--x:-8%;  --y:12%; --s:10px; --dl:0s"></i>
+        <i style="--x:104%; --y:30%; --s:14px; --dl:.6s"></i>
+        <i style="--x:-14%; --y:62%; --s:8px;  --dl:1.2s"></i>
+        <i style="--x:108%; --y:74%; --s:11px; --dl:.3s"></i>
+        <i style="--x:18%;  --y:-8%; --s:9px;  --dl:.9s"></i>
+        <i style="--x:78%;  --y:104%;--s:12px; --dl:1.5s"></i>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Python</span><span>&bull;</span><span>JavaScript</span><span>&bull;</span><span>React</span><span>&bull;</span><span>Vue</span><span>&bull;</span><span>Node.js</span><span>&bull;</span><span>Django</span><span>&bull;</span><span>PHP</span><span>&bull;</span><span>Java</span><span>&bull;</span><span>C / C++</span><span>&bull;</span><span>REST APIs</span><span>&bull;</span><span>Git</span><span>&bull;</span>
+      <span>Python</span><span>&bull;</span><span>JavaScript</span><span>&bull;</span><span>React</span><span>&bull;</span><span>Vue</span><span>&bull;</span><span>Node.js</span><span>&bull;</span><span>Django</span><span>&bull;</span><span>PHP</span><span>&bull;</span><span>Java</span><span>&bull;</span><span>C / C++</span><span>&bull;</span><span>REST APIs</span><span>&bull;</span><span>Git</span><span>&bull;</span>
+    </div>
+  </div>
+</section>
+
+<div class="px-divider" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">01 // About</span>
+      <h2>Turning coursework and certificates into <span class="grad">working software</span>.</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          I&rsquo;m <strong>Neo S. Chavez</strong>, an Information Technology graduate building a career in
+          software development. My focus is the web &mdash; clean front-ends with HTML, CSS, React and Vue,
+          backed by Node.js, PHP and Django services talking over REST.
+        </p>
+        <p>
+          Alongside development, I&rsquo;ve built a certified foundation in networking, systems and security
+          through the Cisco Networking Academy &mdash; the layer most developers only meet when something
+          breaks. Most recently I worked as an <strong>AI Automation Developer intern</strong>, training and
+          maintaining chatbot agents in production.
+        </p>
+      </div>
+
+      <aside class="about-card reveal" style="--d:.1s">
+        <h3>Quick facts</h3>
+        <ul class="fact-list">
+          <li><span>Role</span><b>Software Developer</b></li>
+          <li><span>Degree</span><b>BS Information Technology</b></li>
+          <li><span>School</span><b>Pateros Technological College</b></li>
+          <li><span>Years</span><b>2022 &ndash; 2026</b></li>
+          <li><span>Focus</span><b>Web &amp; App Development</b></li>
+          <li><span>Status</span><b class="ok">Available for work</b></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary btn-block">Let&rsquo;s talk</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERTISE ============ -->
+<section class="section alt" id="expertise">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">02 // Expertise</span>
+      <h2>What I <span class="grad">work with</span>.</h2>
+      <p class="section-sub">Languages, frameworks and platforms I build with day to day.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+        </div>
+        <h3>Programming Languages</h3>
+        <p>Core languages I write and read fluently across scripting, application and systems work.</p>
+        <div class="tags">
+          <span>Python</span><span>JavaScript</span><span>Java</span><span>C</span><span>C++</span><span>HTML</span>
+        </div>
+      </article>
+
+      <article class="card reveal" style="--d:.06s">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        </div>
+        <h3>Frontend Development</h3>
+        <p>Responsive, component-driven interfaces &mdash; from hand-written CSS to modern SPA frameworks.</p>
+        <div class="tags">
+          <span>CSS</span><span>React</span><span>Vue</span><span>Responsive UI</span>
+        </div>
+      </article>
+
+      <article class="card reveal" style="--d:.12s">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/></svg>
+        </div>
+        <h3>Backend &amp; APIs</h3>
+        <p>Server-side logic and data layers, exposed through clean REST services.</p>
+        <div class="tags">
+          <span>Node.js</span><span>PHP</span><span>Django</span><span>REST APIs</span>
+        </div>
+      </article>
+
+      <article class="card reveal" style="--d:.18s">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/></svg>
+        </div>
+        <h3>Tooling &amp; Version Control</h3>
+        <p>Branch-based workflows, code review and release habits that keep a codebase sane.</p>
+        <div class="tags">
+          <span>Git</span><span>GitHub</span><span>App Development</span>
+        </div>
+      </article>
+
+      <article class="card reveal" style="--d:.24s">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V4M8 4h8M9 14h.01M15 14h.01"/></svg>
+        </div>
+        <h3>AI &amp; Automation</h3>
+        <p>Chatbot automation and agent training &mdash; prompt design, knowledge bases and daily QA of live conversations.</p>
+        <div class="tags">
+          <span>Ollama</span><span>Agent Training</span><span>Prompt Engineering</span><span>Chatbot Automation</span>
+        </div>
+      </article>
+
+      <article class="card reveal" style="--d:.3s">
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3>Networking &amp; Security</h3>
+        <p>Cisco-certified fundamentals in network configuration, support, troubleshooting and cybersecurity.</p>
+        <div class="tags">
+          <span>Network Config</span><span>Addressing</span><span>Support &amp; Security</span><span>Cybersecurity</span><span>IoT</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE + EDUCATION ============ -->
+<section class="section" id="experience">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">03 // Journey</span>
+      <h2>Experience &amp; <span class="grad">education</span>.</h2>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-dot alt-dot"></div>
+        <div class="tl-body">
+          <div class="tl-top">
+            <div>
+              <span class="tl-kicker">Bachelors Degree</span>
+              <h3>Bachelor of Science in Information Technology</h3>
+              <p class="tl-org">Pateros Technological College</p>
+            </div>
+            <span class="badge">2022 - 2026</span>
+          </div>
+          <p class="tl-note">
+            Four-year IT degree covering programming, web and application development, databases,
+            networking and systems administration.
+          </p>
+        </div>
+      </div>
+
+      <div class="tl-item reveal" style="--d:.08s">
+        <div class="tl-dot"></div>
+        <div class="tl-body">
+          <div class="tl-top">
+            <div>
+              <span class="tl-kicker">Work Experience</span>
+              <h3>AI Automation Developer &mdash; Intern</h3>
+              <p class="tl-org">TTrendCorp &middot; 112 Maryland St., Immaculate Conception, Quezon City</p>
+            </div>
+            <span class="badge">April 2026</span>
+          </div>
+          <ul class="tl-list">
+            <li>Automated customer-facing chatbots across Instagram, Facebook and Pancake.</li>
+            <li>Trained and tuned agent models using Crab, Telegram and Ollama.</li>
+            <li>Ran daily maintenance checks and reviewed live chatbot conversations.</li>
+            <li>Identified unanswered questions and incorrect AI responses from real transcripts.</li>
+            <li>Updated prompts and the knowledge base to close the gaps found.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section class="section alt" id="certifications">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">04 // Credentials</span>
+      <h2>Certifications &amp; <span class="grad">training</span>.</h2>
+      <p class="section-sub">Cisco Networking Academy, SoloLearn, ASEAN Foundation and university-hosted industry webinars. Click any certificate to view it full size.</p>
+    </div>
+
+    <div class="cert-filters reveal">
+      <button type="button" class="chip active" data-filter="all">All</button>
+      <button type="button" class="chip" data-filter="cisco">Cisco Academy</button>
+      <button type="button" class="chip" data-filter="dev">Development</button>
+      <button type="button" class="chip" data-filter="webinar">Webinars + AI</button>
+    </div>
+
+    <div class="cert-grid" id="certGrid">
+
+      <figure class="cert reveal" data-cat="dev">
+        <div class="cert-img"><img loading="lazy" src="assets/img/certs/CERT4.jpg" alt="SoloLearn Web Development certificate"></div>
+        <figcaption><h4>Web Development</h4><p>SoloLearn &middot; Sept 2025</p></figcaption>
+      </figure>
+
+      <figure class="cert reveal" data-cat="cisco">
+        <div class="cert-img"><img loading="lazy" src="assets/img/certs/CERT9.jpg" alt="Cisco Network Technician Career Path Exam certificate"></div>
+        <figcaption><h4>Network Technician Career Path</h4><p>Cisco Networking Academy &middot; May 2026</p></figcaption>
+      </figure>
+
+      <figure class="cert reveal" data-cat="cisco">
+        <div class="cert-img"><img loading="lazy" src="assets/img/certs/CAERT13.jpg" alt="Cisco Networking Basics certificate"></div>
+        <figcaption><h4>Networking Basics</h4><p>Cisco Networking Academy &middot; Mar 2026</p></figcaption>
+      </figure>
+
+      <figure class="cert reveal" data-cat="cisco">
+        <div class="cert-img"><img loading="lazy" src="assets/img/certs/CERT10.jpg" alt="Cisco Network Support and Security certificate"></div>
+        <figcaption><h4>Network Support &amp; Security</h4><p>Cisco Networking Academy &middot; Apr 2026</p></figcaption>
+      </figure>
+
+      <figure class="cert reveal" data-cat="cisco">
+        <div class="cert-img"><img loading="lazy" src="assets/img/certs/CERT11.jpg" alt="Cisco Network Addressing and Basic Troubleshooting certificate"></div>
+        <figcaption><h4>Network Addressing &amp; Troubleshooting</h4><p>Cisco Networking Academy &middot; Apr 2026</p></figcaption>
+      </figure>
+
+      <figure class="cert reveal" data-cat="cisco">
+        <div class="cert-img"><img loading="lazy" src="assets/img/certs/CERT12.jpg" alt="Cisco Networking Devices and Initial Configuration certificate"></div>
+        <figcaption><h4>Networking Devices &amp; Initial Configuration</h4><p>Cisco Networking Academy &middot; Apr 2026</p></figcaption>
+      </figure>
+
+      <figure class="cert reveal" data-cat="cisco">
+        <div class="cert-img"><img loading="lazy" src="assets/img/certs/CERT5.jpg" alt="Cisco Introduction to Cybersecurity certificate"></div>
+        <figcaption><h4>Introduction to Cybersecurity</h4><p>Cisco Networking Academy &middot; May 2026 <em>&middot; 90%</em></p></figcaption>
+      </figure>
+
+      <figure class="cert reveal" data-cat="cisco">
+        <div class="cert-img"><img loading="lazy" src="assets/img/certs/CERT7.jpg" alt="Cisco Operating Systems Basics certificate"></div>
+        <figcaption><h4>Operating Systems Basics</h4><p>Cisco Networking Academy &middot; May 2026 <em>&middot; 94%</em></p></figcaption>
+      </figure>
+
+      <figure class="cert reveal" data-cat="cisco">
+        <div class="cert-img"><img loading="lazy" src="assets/img/certs/CERT8.jpg" alt="Cisco Computer Hardware Basics certificate"></div>
+        <figcaption><h4>Computer Hardware Basics</h4><p>Cisco Networking Academy &middot; May 2026 <em>&middot; 90%</em></p></figcaption>
+      </figure>
+
+      <figure class="cert reveal" data-cat="cisco">
+        <div class="cert-img"><img loading="lazy" src="assets/img/certs/CERT6.jpg" alt="Cisco Introduction to IoT and Digital Transformation certificate"></div>
+        <figcaption><h4>IoT &amp; Digital Transformation</h4><p>Cisco Networking Academy &middot; May 2026 <em>&middot; 93%</em></p></figcaption>
+      </figure>
+
+      <figure class="cert reveal" data-cat="webinar">
+        <div class="cert-img"><img loading="lazy" src="assets/img/certs/CERT1.jpg" alt="AI Ready ASEAN Hour of Code certificate"></div>
+        <figcaption><h4>AI Ready ASEAN &mdash; Hour of Code</h4><p>ASEAN Foundation &middot; 2025</p></figcaption>
+      </figure>
+
+      <figure class="cert reveal" data-cat="webinar">
+        <div class="cert-img"><img loading="lazy" src="assets/img/certs/CAERT3.jpg" alt="DevSecOps webinar certificate"></div>
+        <figcaption><h4>DevSecOps: Security in the SDLC</h4><p>WVSU College of ICT &middot; Oct 2025</p></figcaption>
+      </figure>
+
+      <figure class="cert reveal" data-cat="webinar">
+        <div class="cert-img"><img loading="lazy" src="assets/img/certs/CERT2.jpg" alt="Cloud Migration Strategies webinar certificate"></div>
+        <figcaption><h4>Cloud Migration Strategies</h4><p>WVSU College of ICT &middot; Oct 2025</p></figcaption>
+      </figure>
+
+    </div>
+  </div>
+</section>
+
+<div class="px-divider flip" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="contact-panel reveal">
+      <div class="contact-left">
+        <span class="eyebrow">05 // Contact</span>
+        <h2>Let&rsquo;s build something <span class="grad">together</span>.</h2>
+        <p>
+          Open to software development roles, freelance work and collaboration.
+          The fastest way to reach me is email or a call.
+        </p>
+        <div class="contact-list">
+          <a class="contact-row" href="mailto:chavezneo6@gmail.com">
+            <span class="c-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></span>
+            <span><small>Email</small><b>chavezneo6@gmail.com</b></span>
+          </a>
+          <a class="contact-row" href="tel:+639245752740">
+            <span class="c-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+            <span><small>Phone</small><b>0924 575 2740</b></span>
+          </a>
+          <a class="contact-row" href="https://github.com/neosarmiento12-beep" target="_blank" rel="noopener">
+            <span class="c-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.8 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.8 2.7 1.3 3.4 1 .1-.7.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.4 4.7 18.4 5 18.4 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.8-5.8 7.8-10.9C23.5 5.7 18.3.5 12 .5z"/></svg></span>
+            <span><small>GitHub</small><b>neosarmiento12-beep</b></span>
+          </a>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <h3>Send a message</h3>
+        <div class="field">
+          <label for="cname">Name</label>
+          <input id="cname" name="name" type="text" placeholder="Your name" required>
+        </div>
+        <div class="field">
+          <label for="cmail">Email</label>
+          <input id="cmail" name="email" type="email" placeholder="you@company.com" required>
+        </div>
+        <div class="field">
+          <label for="cmsg">Message</label>
+          <textarea id="cmsg" name="message" rows="4" placeholder="Tell me about the role or project..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">
+          Send message
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4 20-7z"/></svg>
+        </button>
+        <p class="form-note" id="formNote">Opens your email app with the message ready to send.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark small">NC</span>
+      <p>&copy; <span id="year">2026</span> Neo S. Chavez &mdash; Software Developer</p>
+    </div>
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<a href="#home" class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</a>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate viewer">
+  <button type="button" class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+  <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">&#8249;</button>
+  <figure class="lb-figure">
+    <img id="lbImg" src="" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next">&#8250;</button>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
